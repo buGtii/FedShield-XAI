@@ -1,0 +1,27 @@
+
+# Datasets and large data files
+*.csv
+*.csv.gz
+*.parquet
+*.npy
+*.npz
+
+# Model artifacts and caches
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+venv/
+.venv/
+*.log
+
+# Temporary files
+.DS_Store
