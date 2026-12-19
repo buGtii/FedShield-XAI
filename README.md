@@ -74,3 +74,29 @@ Dataset files and large intermediate artifacts are excluded.
 ## Research Status
 
 Experimental evaluation and figure generation completed.
+
+
+
+## Results and Visualizations
+
+Detailed experimental results are available in:
+
+- [Results Summary](reports/RESULTS_SUMMARY.md)
+
+### Figures
+
+All research figures are available in [`reports/figures/`](reports/figures/), including:
+- Research architecture
+- Model performance comparison
+- SHAP explainability analysis
+- Noise sensitivity
+- Confusion matrices
+- Client distribution and heterogeneity analysis
+
+## Repository Contents
+
+- Research notebook: experimental workflow
+- `requirements.txt`: Python dependencies
+- `.gitignore`: excluded datasets and temporary artifacts
+- `reports/`: results and research figures
+
